@@ -37,7 +37,6 @@ Construyo soluciones empresariales, plataformas tributarias e integraci&oacute;n
 <span style="background:#21262d;color:#c9d1d9;padding:4px 14px;border-radius:20px;font-size:.82em;border:1px solid #30363d;display:inline-block;margin:2px">Inteligencia Artificial</span>
 </p>
 </div>
-
 <hr>
 <h2 style="color:#f0f6fc;font-size:1.3em;border-bottom:2px solid #58a6ff;padding-bottom:6px;display:inline-block">Sobre M&iacute;</h2>
 <p style="color:#8b949e;font-size:.95em;line-height:1.7">
@@ -46,7 +45,6 @@ Soy desarrollador de software enfocado en la construcci&oacute;n de soluciones e
 <p style="color:#8b949e;font-size:.95em;line-height:1.7">
 He participado en el desarrollo y evoluci&oacute;n de <strong style="color:#c9d1d9">WINSIRIUS</strong>, un ERP con m&aacute;s de tres d&eacute;cadas en el mercado, as&iacute; como en la creaci&oacute;n de plataformas de facturaci&oacute;n electr&oacute;nica, gesti&oacute;n documental e inteligencia artificial aplicada a procesos financieros.
 </p>
-
 <hr>
 <h2 style="color:#f0f6fc;font-size:1.3em;border-bottom:2px solid #58a6ff;padding-bottom:6px;display:inline-block">Trayectoria Profesional</h2>
 <div style="border-left:2px solid #30363d;padding-left:20px;margin-left:4px">
@@ -61,10 +59,8 @@ He participado en el desarrollo y evoluci&oacute;n de <strong style="color:#c9d1
 <span style="color:#3fb950;font-weight:600">IA Financiera</span> <span style="color:#8b949e;font-size:.85em">TypeScript + WhatsApp + Gemini</span>
 </div>
 </div>
-
 <hr>
 <h2 style="color:#f0f6fc;font-size:1.3em;border-bottom:2px solid #58a6ff;padding-bottom:6px;display:inline-block">Stack Tecnol&oacute;gico</h2>
-
 <table>
 <tr>
 <td width="33%" valign="top" style="background:#161b22;border:1px solid #30363d;border-radius:10px;padding:14px">
@@ -72,7 +68,7 @@ He participado en el desarrollo y evoluci&oacute;n de <strong style="color:#c9d1
 <img src="https://img.shields.io/badge/Visual%20FoxPro%209-0A0A0A?style=flat&labelColor=0A0A0A&color=0A0A0A">
 <img src="https://img.shields.io/badge/Delphi%20%2F%20Object%20Pascal-EE1F35?style=flat&logo=delphi&logoColor=white">
 </p>
-<h3 style="color:#f0f6fc;font-size:.9em;margin:0 0 4px">Desktop &amp; Legacy</h3>
+<h3 style="color:#f0f6fc;font-size:.9em;margin:0 0 4px">Desktop & Legacy</h3>
 <p style="color:#8b949e;font-size:.8em;line-height:1.7;margin:0">
 Desarrollo ERP &middot; Sistemas contables &middot; Facturaci&oacute;n &middot; N&oacute;mina &middot; POS<br>
 Mantenimiento de software empresarial
@@ -133,7 +129,7 @@ Integraci&oacute;n ERP &middot; Bases de datos cloud
 <img src="https://img.shields.io/badge/OCR-34A853?style=flat&logo=googledocs&logoColor=white">
 <img src="https://img.shields.io/badge/Baileys-25D366?style=flat&logo=whatsapp&logoColor=white">
 </p>
-<h3 style="color:#f0f6fc;font-size:.9em;margin:0 0 4px">IA &amp; Automatizaci&oacute;n</h3>
+<h3 style="color:#f0f6fc;font-size:.9em;margin:0 0 4px">IA & Automatizaci&oacute;n</h3>
 <p style="color:#8b949e;font-size:.8em;line-height:1.7;margin:0">
 Lectura de facturas &middot; Extracci&oacute;n de datos &middot; Clasificaci&oacute;n documental<br>
 Document AI &middot; Structured Output
@@ -145,7 +141,7 @@ Document AI &middot; Structured Output
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white">
 <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white">
 </p>
-<h3 style="color:#f0f6fc;font-size:.9em;margin:0 0 4px">Cloud &amp; DevOps</h3>
+<h3 style="color:#f0f6fc;font-size:.9em;margin:0 0 4px">Cloud & DevOps</h3>
 <p style="color:#8b949e;font-size:.8em;line-height:1.7;margin:0">
 Control de versiones &middot; Despliegues autom&aacute;ticos &middot; Hosting<br>
 Integraci&oacute;n continua &middot; Git Flow
@@ -153,10 +149,8 @@ Integraci&oacute;n continua &middot; Git Flow
 </td>
 </tr>
 </table>
-
 <hr>
 <h2 style="color:#f0f6fc;font-size:1.3em;border-bottom:2px solid #58a6ff;padding-bottom:6px;display:inline-block">Proyectos Destacados</h2>
-
 <table>
 <tr>
 <td width="33%" valign="top" style="background:#161b22;border:1px solid #30363d;border-radius:10px;padding:14px">
@@ -210,21 +204,18 @@ Gesti&oacute;n financiera personal impulsada por IA y WhatsApp.
 </td>
 </tr>
 </table>
-
 <hr>
 <h2 style="color:#f0f6fc;font-size:1.3em;border-bottom:2px solid #58a6ff;padding-bottom:6px;display:inline-block">Estad&iacute;sticas GitHub</h2>
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=CristianCRB&show_icons=true&theme=dark&bg_color=0d1117&hide_border=true&border_radius=8&icon_color=58a6ff&text_color=c9d1d9&title_color=58a6ff">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CristianCRB&theme=github_dark">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=CristianCRB&theme=dark&background=0d1117&hide_border=true&border_radius=8&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff">
 </p>
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CristianCRB&layout=compact&theme=dark&bg_color=0d1117&hide_border=true&border_radius=8&title_color=58a6ff&text_color=c9d1d9">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CristianCRB&theme=github_dark">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=CristianCRB&theme=github-dark&bg_color=0d1117&hide_border=true&area=true&area_color=58a6ff&line=58a6ff&point=3fb950&color=8b949e">
 </p>
-
 <hr>
 <h2 style="color:#f0f6fc;font-size:1.3em;border-bottom:2px solid #58a6ff;padding-bottom:6px;display:inline-block">Actualmente</h2>
-
 <table>
 <tr>
 <td valign="top" style="background:#161b22;border:1px solid #30363d;border-radius:8px;padding:10px 14px">
@@ -247,7 +238,6 @@ Gesti&oacute;n financiera personal impulsada por IA y WhatsApp.
 <td></td>
 </tr>
 </table>
-
 <hr>
 <h2 style="color:#f0f6fc;font-size:1.3em;border-bottom:2px solid #58a6ff;padding-bottom:6px;display:inline-block">Contacto</h2>
 <p align="center">
@@ -257,11 +247,10 @@ Gesti&oacute;n financiera personal impulsada por IA y WhatsApp.
 <a href="https://www.instagram.com/_winsirius_/" target="_blank" style="display:inline-block;background:#161b22;color:#c9d1d9;padding:10px 20px;border-radius:8px;text-decoration:none;border:1px solid #30363d;font-size:.88em;margin:4px"><span style="font-size:1.2em">📸</span> Instagram</a>
 <a href="mailto:gerencia@winsirius.com" style="display:inline-block;background:#161b22;color:#c9d1d9;padding:10px 20px;border-radius:8px;text-decoration:none;border:1px solid #30363d;font-size:.88em;margin:4px"><span style="font-size:1.2em">📧</span> Correo Electr&oacute;nico</a>
 </p>
-
 <hr>
 <p align="center" style="color:#8b949e;font-size:.88em;font-style:italic">
 Transformando procesos empresariales mediante software e inteligencia artificial.
 </p>
 <p align="center" style="color:#484f58;font-size:.78em">
-&copy; 2026 Cristian Camilo Rodr&iacute;guez Bedoya
+© 2026 Cristian Camilo Rodr&iacute;guez Bedoya
 </p>
